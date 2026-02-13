@@ -1,10 +1,8 @@
 {
-  "category": "ENTITY_SPIRIT",
-
   "meta": {
     "version": "1.0.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-01-14",
+    "last_updated": "2026-02-13",
     "repository": "https://github.com/wyrdness/kapre",
     "maintainers": [
       {
@@ -18,359 +16,110 @@
       "content": "CC-BY-4.0"
     }
   },
-
   "phenomenon": {
     "id": "kapre",
     "name": "Kapre",
-    "aliases": [
-      {
-        "name": "Capre",
-        "language": "Filipino",
-        "region": "Philippines",
-        "meaning": "Variant spelling"
-      }
-    ],
+    "aliases": [],
     "category": "ENTITY_SPIRIT",
-    "subcategory": "Nature Spirit",
+    "subcategory": "Tree Guardian",
     "tags": [
-      "tree-spirit",
-      "giant",
-      "filipino",
-      "nature-spirit",
-      "demon",
-      "guardian",
-      "smoking"
+      "&-interpretation"
     ],
-    "status": "active",
+    "status": "documented",
     "description": {
-      "summary": "A Filipino tree giant or demon, standing 7-9 feet tall with dark skin and muscular build, known for constantly smoking a large cigar or pipe while living in large trees, particularly balete and acacia.",
-      "full": "The Kapre is a towering creature from Filipino folklore, described as a tall (7-9 feet), dark-skinned, hairy, and muscular giant that dwells in large trees, particularly balete and acacia trees. One of its most distinctive features is that it is constantly smoking a large cigar or pipe, with the smell of tobacco smoke often announcing its presence. Generally non-hostile but mischievous, the Kapre is territorial about its tree and acts as a guardian of the forest. It possesses the ability to become invisible to most humans, revealing itself only to those it chooses - often young women it finds attractive. According to folklore, if a Kapre shows itself to a woman and she falls in love with it, wearing the Kapre's belt will cause it to return her feelings. The Kapre protects its tree fiercely, and it is considered bad luck to cut down a tree inhabited by a Kapre without first asking permission. The creature represents traditional Filipino beliefs about forest protection and respect for nature."
+      "summary": "The Kapre is a towering creature from Filipino folklore, described as a tall (7-9 feet), dark-skinned, hairy, and muscular giant that dwells in large trees, particularly balete and acacia trees.",
+      "full": "The Kapre is a towering creature from Filipino folklore, described as a tall (7-9 feet), dark-skinned, hairy, and muscular giant that dwells in large trees, particularly balete and acacia trees. One of its most distinctive features is that it is constantly smoking a large cigar or pipe, with the smell of tobacco smoke often announcing its presence. Generally non-hostile but mischievous, the Kapre is territorial about its tree and acts as a guardian of the forest. The creature represents traditional Filipino beliefs about forest protection and respect for nature. It is considered bad luck to cut down a tree inhabited by a Kapre without first asking permission. ⚠️ **Cultural Sensitivity**: This is part of living Filipino cultural heritage with environmental significance. Approach with respect."
     },
     "etymology": {
-      "origin": "Possibly from Spanish 'cafre' (meaning 'savage' or 'infidel'), reflecting colonial influences on indigenous forest spirit traditions",
-      "meaning": "Tree-dwelling giant or demon",
-      "first_use": "Spanish colonial period, though may represent pre-colonial spirits"
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
     }
   },
-
   "classification": {
     "taxonomy": {
       "category": "ENTITY_SPIRIT",
-      "type": "Nature Spirit",
-      "subtype": "Tree Guardian",
-      "variant": "Filipino"
+      "type": "Tree Guardian",
+      "subtype": "Unknown",
+      "variant": "Unknown"
     },
-    "related_phenomena": [
-      {
-        "id": "tikbalang",
-        "name": "Tikbalang",
-        "relationship": "related",
-        "description": "Another Filipino nature spirit, both are environmental guardians"
-      },
-      {
-        "id": "leshy",
-        "name": "Leshy",
-        "relationship": "similar",
-        "description": "Slavic forest spirit, similar role as nature guardian"
-      }
-    ]
+    "related_phenomena": []
   },
-
   "characteristics": {
     "physical": {
-      "height": {
-        "min": 2.1,
-        "max": 2.7,
-        "unit": "meters",
-        "confidence": "folklore"
-      },
-      "features": [
-        {
-          "feature": "Dark skin",
-          "description": "Very dark or black skin tone",
-          "frequency": "always"
-        },
-        {
-          "feature": "Hairy body",
-          "description": "Covered in hair, often described as very hairy",
-          "frequency": "always"
-        },
-        {
-          "feature": "Muscular build",
-          "description": "Extremely muscular and powerfully built",
-          "frequency": "always"
-        },
-        {
-          "feature": "Large cigar/pipe",
-          "description": "Constantly smoking a large tobacco cigar or pipe",
-          "frequency": "always"
-        },
-        {
-          "feature": "Glowing red eyes",
-          "description": "Eyes that glow red in the darkness",
-          "frequency": "common"
-        },
-        {
-          "feature": "Tall stature",
-          "description": "Standing 7-9 feet tall",
-          "frequency": "always"
-        }
-      ],
-      "morphology": "Tall, dark-skinned, hairy humanoid giant with muscular build. Always depicted with large cigar or pipe."
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
     },
-    "abilities": [
-      {
-        "ability": "Invisibility",
-        "description": "Can become invisible to most humans, revealing self selectively",
-        "frequency": "common",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Attraction",
-        "description": "Can cause women to fall in love if it reveals itself to them",
-        "frequency": "occasional",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Superhuman strength",
-        "description": "Immense physical power",
-        "frequency": "common",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Tree bonding",
-        "description": "Spiritually connected to specific tree, guards it fiercely",
-        "frequency": "always",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Smoke production",
-        "description": "Constantly smoking, creating visible smoke clouds",
-        "frequency": "always",
-        "evidence_level": "folklore"
-      }
-    ],
+    "abilities": [],
     "behavior": {
-      "activity_period": "nocturnal",
-      "disposition": "neutral",
-      "social_structure": "solitary",
-      "habitat_preference": [
-        "large trees",
-        "balete trees",
-        "acacia trees",
-        "old-growth trees",
-        "forest areas"
-      ],
-      "diet": "Unknown, constantly smokes tobacco",
-      "patterns": [
-        "Lives in specific tree",
-        "Territorial about its tree",
-        "Generally non-hostile but mischievous",
-        "Attracts women by revealing itself",
-        "Guards tree from cutting",
-        "Announces presence with tobacco smoke smell",
-        "May play pranks on humans"
-      ]
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
     }
   },
-
   "distribution": {
     "range": {
-      "description": "Throughout the Philippines, particularly in rural areas with large old trees. Strong presence wherever balete and acacia trees are found.",
-      "continents": ["Asia"],
-      "countries": ["Philippines"],
-      "regions": [
-        "Luzon",
-        "Visayas",
-        "Mindanao",
-        "Rural provinces",
-        "Forested areas"
-      ]
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
     },
+    "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Spanish colonial period",
+        "date": "Unknown",
         "circa": true,
-        "source": "Colonial documentation, though likely represents pre-colonial beliefs"
-      },
-      "peak_activity_periods": [
-        {
-          "period": "Traditional era",
-          "description": "Strong presence in pre-colonial and colonial Filipino culture"
-        },
-        {
-          "period": "Modern folklore",
-          "description": "Continues as active part of Filipino folk tradition"
-        }
-      ]
+        "source": "Traditional folklore"
+      }
     }
   },
-
   "history": {
     "origins": {
-      "cultural_roots": "Likely pre-colonial Filipino tree spirit traditions, possibly influenced by Spanish colonial concepts. May represent indigenous environmental guardians with colonial-era adaptations.",
-      "earliest_accounts": "Documented during Spanish colonial period, though oral traditions likely predate contact.",
-      "folklore_connections": "Part of broader Filipino nature spirit traditions, related to environmental protection and forest guardianship beliefs."
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
     },
-    "timeline": [
-      {
-        "date": "Pre-colonial (possible)",
-        "event": "Origins in indigenous tree spirit beliefs",
-        "significance": "Forest guardian traditions predate Spanish contact",
-        "source": "Inferred from anthropological analysis"
-      },
-      {
-        "date": "1521-1898",
-        "event": "Spanish colonial period",
-        "significance": "Folklore documented, name possibly from Spanish 'cafre'",
-        "source": "Colonial records"
-      },
-      {
-        "date": "20th century",
-        "event": "Modern documentation",
-        "significance": "Folklore collected by Filipino scholars",
-        "source": "Anthropological studies"
-      },
-      {
-        "date": "Present",
-        "event": "Environmental symbolism",
-        "significance": "Used to promote forest conservation and environmental awareness",
-        "source": "Contemporary culture"
-      }
-    ],
-    "modern_era": "The Kapre remains an important figure in Filipino folklore, serving as a symbol of forest protection and environmental conservation. It appears in literature, film, television, and continues in folk beliefs about respecting nature."
+    "timeline": []
   },
-
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
   "cultural": {
     "folklore": {
-      "traditions": [
-        "Asking permission before cutting tree",
-        "Offerings to Kapre before tree removal",
-        "Saying 'tabi tabi po' near old trees",
-        "Belt legend for love reciprocation"
-      ],
-      "stories": [
-        "Tales of women attracted to Kapre",
-        "Stories of bad luck from cutting Kapre's tree",
-        "Encounters announced by tobacco smoke",
-        "Kapre protecting its territory"
-      ],
-      "beliefs": "Respected and feared as guardian of trees. Cutting a Kapre's tree without permission brings bad luck or misfortune."
-    },
-    "indigenous": {
-      "cultures": [
-        "Various Filipino ethnic groups",
-        "Tagalog peoples",
-        "Rural communities"
-      ],
-      "significance": "Represents forest protection and respect for nature. Teaches that trees have guardians and cutting them has consequences. Environmental protection message embedded in folklore.",
-      "sensitivity_note": "This is part of living Filipino cultural heritage with environmental significance. Approach with respect.",
-      "respect_guidelines": "Recognize as active cultural tradition promoting environmental stewardship, not mere superstition."
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
     },
     "popular_culture": {
-      "literature": [
-        "\"Creatures of Philippine Lower Mythology\" by Maximo Ramos",
-        "Filipino fantasy novels and comics",
-        "Children's books about Filipino folklore"
-      ],
-      "film_tv": [
-        "\"Wansapanataym\" TV series episodes",
-        "\"Kapre\" (various Filipino films)",
-        "Filipino horror and fantasy shows",
-        "Environmental education programs"
-      ],
-      "games": [
-        "Filipino indie games featuring local folklore",
-        "Mobile games with Filipino mythology"
-      ],
-      "other": [
-        "Environmental conservation campaigns",
-        "Subject of Filipino art and illustration",
-        "Popular in Filipino comics (komiks)",
-        "Tourism and cultural education"
-      ]
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
     }
   },
-
-  "encounter_protocols": {
-    "preventive": [
-      {
-        "method": "Say 'tabi tabi po' near old trees",
-        "description": "Respectful greeting when passing large trees (excuse me)",
-        "effectiveness": "traditional"
-      },
-      {
-        "method": "Show respect to trees",
-        "description": "Treat old trees and forests with reverence",
-        "effectiveness": "traditional"
-      },
-      {
-        "method": "Avoid smoking near its tree",
-        "description": "Some traditions suggest avoiding tobacco near Kapre territory",
-        "effectiveness": "traditional"
-      }
-    ],
-    "before_cutting_tree": [
-      {
-        "method": "Ask permission",
-        "description": "Request permission from the Kapre before cutting its tree",
-        "effectiveness": "traditional"
-      },
-      {
-        "method": "Make offerings",
-        "description": "Leave offerings of tobacco or other items",
-        "effectiveness": "traditional"
-      },
-      {
-        "method": "Perform ritual",
-        "description": "Conduct traditional ritual before tree removal",
-        "effectiveness": "traditional"
-      }
-    ],
-    "signs_of_presence": [
-      {
-        "sign": "Tobacco smoke smell",
-        "description": "Strong smell of cigar or pipe smoke with no visible source"
-      },
-      {
-        "sign": "Tree movement",
-        "description": "Large tree moving or shaking with no wind"
-      },
-      {
-        "sign": "Red glowing eyes",
-        "description": "Glowing red eyes visible in tree branches at night"
-      },
-      {
-        "sign": "Feeling of being watched",
-        "description": "Strong sense of presence near large trees"
-      }
-    ]
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
   },
-
-  "sources": [
-    {
-      "id": "ramos-1971",
-      "type": "book",
-      "title": "Creatures of Philippine Lower Mythology",
-      "authors": ["Maximo D. Ramos"],
-      "publication": "University of the Philippines Press",
-      "date": "1971"
-    },
-    {
-      "id": "eugenio-2007",
-      "type": "book",
-      "title": "Philippine Folk Literature: An Anthology",
-      "authors": ["Damiana L. Eugenio"],
-      "publication": "University of the Philippines Press",
-      "date": "2007"
-    },
-    {
-      "id": "demetrio-1991",
-      "type": "book",
-      "title": "The Soul Book: Introduction to Philippine Pagan Religion",
-      "authors": ["Francisco R. Demetrio", "Gilda Cordero-Fernando", "Roberto Nakpil-Zialcita"],
-      "publication": "GCF Books",
-      "date": "1991"
-    }
-  ]
+  "sources": []
 }
