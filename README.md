@@ -1,373 +1,187 @@
 # Kapre
 
-> *"If you smell tobacco smoke in the forest but see no fire, the Kapre is watching."*
+> The Kapre is a giant, dark-skinned, tobacco-smoking tree-dwelling spirit of Philippine folklore, traditionally associated with large balete, acacia, and mango trees. Generally non-hostile but mischievous and territorial, the kapre is regarded as a guardian of its tree.
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Status](https://img.shields.io/badge/status-active-brightgreen)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-07-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-documented-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `kapre` |
 | **Category** | ENTITY_SPIRIT |
-| **Classification** | Nature Spirit / Tree Guardian / Filipino |
-| **First Recorded** | Spanish colonial period |
-| **Primary Region** | Philippines (Forest areas) |
-| **Status** | Traditional folklore |
+| **Subcategory** | Tree-dwelling forest giant |
+| **First recorded** | 1521-03-17 |
+| **Primary range** | Found throughout the Philippine archipelago, especially in lowland forests, rural barangays, and old agricultural land where balete and other large trees survive |
+| **Status** | documented |
 
 ---
-
 ## Overview
 
-The Kapre is a towering creature from Filipino folklore, described as a tall (7-9 feet), dark-skinned, hairy, and muscular giant that dwells in large trees, particularly balete and acacia trees.
-
-One of its most distinctive features is that it is constantly smoking a large cigar or pipe, with the smell of tobacco smoke often announcing its presence. Generally non-hostile but mischievous, the Kapre is territorial about its tree and acts as a guardian of the forest.
-
-The creature represents traditional Filipino beliefs about forest protection and respect for nature. It is considered bad luck to cut down a tree inhabited by a Kapre without first asking permission.
-
-⚠️ **Cultural Sensitivity**: This is part of living Filipino cultural heritage with environmental significance. Approach with respect.
+The Kapre is a class of tall, dark-skinned, hairy male giant of Philippine folklore, generally said to be 7–9 feet (2–3 m) tall, often shown wearing a bahag (loincloth), and almost always smoking a large cigar or pipe whose tobacco glow is one of the principal field-signs witnesses use to identify a kapre's presence. The kapre lives in large, old trees — most famously balete (Ficus species), acacia, mango, and bamboo — and is regarded as a guardian or 'owner' of that tree; cutting down a kapre's tree without first asking permission is said to bring misfortune. Kapres are usually mischievous rather than dangerous: they confuse travelers, cause people to lose their way in familiar surroundings, rustle branches when there is no wind, or (in some accounts) fall in love with a human and stalk them benignly. The word 'kapre' is a Spanish-period loan from cafre, ultimately from the Arabic kāfir ('infidel', 'non-believer'), a pejorative used by colonial Spaniards for dark-skinned peoples of the East Indies and Africa; the earliest attestation in the Philippine context is in Antonio Pigafetta's chronicle of the Magellan circumnavigation (chapri, recorded 1521). Modern folklorists generally read the kapre as a colonial-era racialization of indigenous forest-dwelling peoples (the Aeta / Agta, Mamanwa, and other Negrito groups) refracted into a forest-giant figure, layered onto deeper indigenous traditions of forest engkanto and tree-spirit guardians. The kapre remains a vivid figure in modern Filipino popular culture, present in komiks, films, the Trese graphic-novel and Netflix series (2021), and as a ubiquitous Halloween / town-fiesta character.
 
 ---
+## Names & Aliases
 
-## Etymology & Names
+| Name | Origin | Meaning |
+|---|---|---|
+| Kapre | Tagalog (loanword from Spanish cafre / Arabic kāfir) | From Spanish cafre, ultimately Arabic kāfir ('non-believer'); colonial-era pejorative reapplied to a folkloric giant |
+| Agta | Bikolano / Visayan | 'Black one' / dark-skinned forest giant; regional analogue of the kapre |
+| Chapri | Spanish (Pigafetta, 1521) | Earliest Spanish-language attestation, recorded by Antonio Pigafetta during the Magellan expedition |
 
-### Primary Name
-- **Kapre** — Possibly from Spanish "cafre" (meaning "savage" or "infidel"), reflecting colonial influences on indigenous forest spirit traditions. Represents tree-dwelling giant or demon.
+## Etymology
 
-### Alternative Names
-
-| Name | Language/Region | Meaning |
-|------|-----------------|---------|
-| Capre | Filipino | Variant spelling |
-
----
-
-## Classification
-
-### Taxonomy
-```
-Category: ENTITY_SPIRIT
-├── Type: Nature Spirit
-├── Subtype: Tree Guardian
-└── Variant: Filipino
-```
-
-### Related Phenomena
-
-| Phenomenon | Relationship | Description |
-|------------|--------------|-------------|
-| [Tikbalang](/tikbalang) | Related | Another Filipino nature spirit, both environmental guardians |
-| [Leshy](/leshy) | Similar | Slavic forest spirit with similar guardian role |
+- **Origin**: Spanish cafre, from Arabic kāfir ('infidel'); applied during the colonial period in the Philippines and East Indies as a racial pejorative for dark-skinned peoples
+- **Meaning**: Literally 'infidel / unbeliever'; in folkloric usage, redirected to denote a tall, dark-skinned tree-dwelling giant
+- **First use**: Earliest Philippine-context attestation is 'chapri' in Antonio Pigafetta's account of the Magellan voyage (1521); 'kapre' as folkloric figure is documented from the Spanish colonial period onward
 
 ---
+## Related Phenomena
 
-## Characteristics
+- [Tikbalang](../tikbalang/) — _related_: Tall horse-headed Philippine forest spirit; often grouped with the kapre in regional folklore
+- [Duwende](../duwende/) — _related_: Philippine earth-dwarves / dwarves; share the engkanto-spirit category
+- [Engkanto](../engkanto/) — _superset_: Broad Philippine category of nature-spirit / enchanted being to which the kapre belongs
+- [Agta (folkloric giant)](../agta/) — _regional_variant_: Bikol / Visayan dark-skinned forest giant, sometimes synonymous with the kapre
+- [Cyclops / oni](../kapre-ng-bulwagan/) — _similar_: Comparable forest-giant motifs in other cultures (the Greek cyclops, the Japanese oni)
 
-### Physical Description
+---
+## Physical Description
 
-| Attribute | Description |
-|-----------|-------------|
-| **Height** | 7-9 feet (2.1-2.7 meters) |
-| **Skin** | Very dark or black |
-| **Build** | Extremely muscular and powerful |
-| **Hair** | Very hairy body |
-| **Signature** | Constantly smoking large cigar or pipe |
+- **Height**: 2.1–3 meters _(low confidence)_
+- **Coloration**: dark brown, black, deep grey-brown
+- **Morphology**: Bipedal humanoid giant; otherwise human in proportion.
 
-### Distinguishing Features
+### Features
 
 | Feature | Description | Frequency |
-|---------|-------------|-----------|
-| Dark skin | Very dark or black skin tone | Always |
-| Hairy body | Covered in thick hair | Always |
-| Muscular build | Powerfully built, immense strength | Always |
-| Large cigar/pipe | Constantly smoking tobacco | Always |
-| Glowing red eyes | Eyes that glow red in darkness | Common |
-| Tall stature | Standing 7-9 feet tall | Always |
+|---|---|---|
+| Towering stature | 7–9 ft (2.1–3 m); muscular, hairy body | always |
+| Dark, hairy skin | Dark-skinned and covered in coarse body hair | always |
+| Large lit cigar / tabako | Almost universally depicted smoking a large, glowing cigar or native tabako, the smell of which often announces the kapre's presence | always |
+| Glowing red eyes | Eyes glow red, especially at night, often visible from the canopy | common |
+| Bahag loincloth | Wears the indigenous bahag (loincloth) | common |
+| Magical belt | In some traditions, a magical belt that confers invisibility; central to stories of kapres infatuated with humans | occasional |
 
-**Most Distinctive:** The constant smoking - the smell of tobacco often announces a Kapre's presence before it is seen.
+## Reported Abilities
 
-### Reported Abilities
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Disorientation of travelers | Causes humans to lose their way in familiar terrain; sometimes called 'nalilihiyan' / 'nakakalimutan ang daan' | common | folklore |
+| Invisibility | Can render itself partly invisible, especially when wearing its magical belt | common | folklore |
+| Strong smoke / tobacco scent | The smell of strong tobacco at night with no human source is a classic field-sign of a kapre | always | folklore |
+| Friendship / infatuation with humans | Kapres are sometimes said to fall in love with a particular human and follow them benignly | occasional | folklore |
 
-| Ability | Description | Evidence Level |
-|---------|-------------|----------------|
-| Invisibility | Can become invisible to most humans, reveals self selectively | Folklore |
-| Attraction | Can cause women to fall in love if it reveals itself | Folklore |
-| Superhuman strength | Immense physical power | Folklore |
-| Tree bonding | Spiritually connected to specific tree, guards fiercely | Folklore |
-| Smoke production | Constantly smoking, creating visible smoke clouds | Folklore |
+## Behavior
 
-### Behavioral Patterns
-
-- **Activity Period**: Nocturnal (primarily)
-- **Disposition**: Neutral (non-hostile but mischievous)
-- **Social Structure**: Solitary
-- **Habitat Preference**: Large old trees (balete, acacia preferred)
-- **Diet**: Unknown (constantly smokes tobacco)
-
-**Key Behaviors:**
-- Lives in a specific tree
-- Extremely territorial about its tree
-- Generally non-hostile but mischievous
-- Attracts women by revealing itself
-- Guards tree from cutting
-- Announces presence with tobacco smoke smell
-- May play pranks on humans
+- **Activity**: nocturnal
+- **Disposition**: neutral
+- **Social structure**: solitary
+- **Habitat**: balete trees (Ficus), old acacia trees, old mango trees, bamboo groves, village outskirts and forest edges
+- **Diet**: Folk reports vary; smoking and human-style food offerings, with some traditions describing carnivorous behavior
 
 ---
+## Distribution
 
-## The Smoking Giant
+Found throughout the Philippine archipelago, especially in lowland forests, rural barangays, and old agricultural land where balete and other large trees survive.
 
-### Tobacco Smoke as Signature
+### Hotspots
 
-The Kapre's most distinctive characteristic is its perpetual smoking:
-
-**Signs:**
-- Strong smell of cigar or pipe tobacco
-- Visible smoke in trees with no source
-- Smoke smell near large trees at night
-- No fire visible despite smoke
-
-This makes the Kapre one of the easiest spirits to detect - if you smell tobacco smoke in the forest but see no smoker, a Kapre may be near.
+| Location | Region | Sightings | Peak |
+|---|---|---|---|
+| Old balete groves | Various, Philippines |  | Folkloric (continuous) |
 
 ---
-
-## Tree Guardian Role
-
-### The Kapre's Tree
-
-Each Kapre is spiritually bonded to a specific tree:
-
-**Preferred Trees:**
-- **Balete trees** (strangler figs) - most common
-- **Acacia trees** - also favored
-- **Old-growth trees** - large, ancient specimens
-- **Prominent forest trees** - tallest or most distinctive
-
-**Guardian Behavior:**
-- Fiercely protects its tree
-- Resists any attempt to cut it down
-- Brings bad luck to those who harm it without permission
-- May become aggressive if tree is threatened
-
----
-
-## Kapre and Romance
-
-### The Attraction Legend
-
-According to folklore, the Kapre has a particular relationship with women:
-
-**The Process:**
-1. Kapre reveals itself to a woman (usually young and beautiful)
-2. Woman may fall in love with the Kapre
-3. If she wears the Kapre's belt, it will return her feelings
-
-**Cultural Interpretation:**
-- Explains mysterious attractions
-- Warns about forest encounters
-- Symbolizes wild/untamed romance
-- May represent pre-colonial beliefs about nature spirits and humans
-
----
-
-## Environmental Protection Message
-
-### Forest Conservation Symbol
-
-The Kapre embodies traditional environmental values:
-
-**Lessons:**
-- Trees have guardians and deserve respect
-- Cutting trees has spiritual consequences
-- Nature must be approached with reverence
-- Permission should be asked before harming nature
-
-**Modern Use:**
-Environmental education programs in the Philippines use the Kapre as a symbol to promote:
-- Forest conservation
-- Respect for old-growth trees
-- Traditional ecological knowledge
-- Sustainable forestry practices
-
----
-
-## Encounter Protocols
-
-### Preventive Measures
-
-| Method | Description | Effectiveness |
-|--------|-------------|---------------|
-| Say "tabi tabi po" | Respectful greeting when passing old trees | Traditional |
-| Show respect to trees | Treat old trees and forests with reverence | Traditional |
-| Avoid disturbing tree | Don't damage or climb Kapre's tree | Traditional |
-
-### Before Cutting a Tree
-
-**Traditional Protocol:**
-1. Observe the tree for signs of Kapre presence
-2. Ask permission from the spirit
-3. Make offerings (tobacco often appropriate)
-4. Perform traditional ritual
-5. Wait for a sign of acceptance
-6. Proceed only if permission granted
-
-**Consequences of Not Asking:**
-- Bad luck
-- Illness
-- Accidents during tree removal
-- Continued misfortune to family
-
-### Signs of Kapre Presence
-
-| Sign | Description |
-|------|-------------|
-| Tobacco smoke smell | Strong cigar/pipe smell with no visible source |
-| Tree movement | Large tree shaking or moving with no wind |
-| Red glowing eyes | Glowing red eyes in tree branches at night |
-| Feeling watched | Strong sense of presence near large trees |
-
----
-
-## Geographic Distribution
-
-### Primary Range
-
-Throughout the Philippines, particularly in rural areas with large old trees. Strong presence wherever balete and acacia trees are found.
-
-**Common Locations:**
-- Rural provinces
-- Forested areas
-- Near old balete trees
-- Areas with large acacia trees
-- Traditional forest groves
-
----
-
 ## Historical Timeline
 
-### Origins
-
-Likely pre-colonial Filipino tree spirit traditions, possibly influenced by Spanish colonial concepts. May represent indigenous environmental guardians with colonial-era name adaptations.
-
-### Key Events
-
 | Date | Event | Significance |
-|------|-------|--------------|
-| Pre-colonial (possible) | Origins in indigenous beliefs | Forest guardian traditions predate Spanish contact |
-| 1521-1898 | Spanish colonial period | Documented, name possibly from Spanish "cafre" |
-| 20th century | Modern documentation | Folklore collected by Filipino scholars |
-| Present | Environmental symbolism | Used to promote forest conservation |
+|---|---|---|
+| 1521-03-17 | Antonio Pigafetta records the term 'chapri' in his account of the Magellan expedition's landing at Suluan / Homonhon, applied to dark-skinned, tattooed indigenous peoples | Earliest Spanish-context attestation of the lexeme that becomes 'kapre' |
+| 1898 | End of Spanish colonial rule in the Philippines; the kapre figure has by this time become a fixture of lowland Christian Filipino folklore | Transition point: folkloric figure inherited into modern Filipino tradition |
+| 2014 | Beginning of the Trese komiks anthology (Budjette Tan and Kajo Baldisimo), which features kapre and other Philippine yokai-class figures prominently | Major modern pop-culture vehicle for the kapre |
+| 2021-06-11 | Netflix premieres the animated series 'Trese', adapted from the komiks; features kapre prominently | Global popular-culture exposure for the kapre |
 
-### Modern Era
+## Evidence
 
-The Kapre remains an important figure in Filipino folklore, serving as a symbol of forest protection and environmental conservation. It appears in literature, film, television, and continues in folk beliefs about respecting nature.
+### Documentary
 
----
-
-## Cultural Significance
-
-### Filipino Perspectives
-
-**Environmental Guardian:**
-- Protects old trees and forests
-- Teaches respect for nature
-- Enforces consequences for environmental damage
-- Embodies traditional ecological knowledge
-
-**Cultural Functions:**
-- Forest protection message
-- Respect for old-growth trees
-- Warning against reckless tree cutting
-- Connection between humans and nature
-
-### Popular Culture
-
-**Literature:**
-- "Creatures of Philippine Lower Mythology" by Maximo Ramos
-- Filipino fantasy novels and comics
-- Environmental education materials
-
-**Film/TV:**
-- "Wansapanataym" TV series episodes
-- Various Filipino horror and fantasy shows
-- Environmental education programs
-
-**Other:**
-- Environmental conservation campaigns
-- Filipino art and illustration
-- Tourism and cultural education
-- Symbol of traditional ecological values
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Pigafetta — Primo viaggio intorno al mondo | 1521 | Antonio Pigafetta's chronicle of the Magellan circumnavigation, including the earliest attestation of 'chapri' (later kapre) in the Philippine context. | verified |
 
 ---
+## Theories & Explanations
 
-## Symbolism & Interpretation
+### Paranormal / Cryptozoological
 
-### Cultural Analysis
+**Indigenous engkanto / tree-guardian** _(Filipino folklore scholarship, Maximo Ramos)_
 
-The Kapre embodies several themes:
-- **Environmental protection**: Guardian of forests and trees
-- **Respect for nature**: Trees have spirits deserving reverence
-- **Consequences**: Harming nature brings repercussions
-- **Traditional wisdom**: Pre-industrial ecological knowledge
+The kapre belongs to a wider category of Philippine engkanto — nature-spirit beings tied to specific trees and places, who guard their homes and respond to respect or disrespect from humans.
 
-### Modern Environmental Use
+### Scientific
 
-The Kapre is increasingly used in:
-- Forest conservation education
-- Anti-logging campaigns
-- Environmental awareness programs
-- Teaching respect for old-growth trees
-- Connecting traditional beliefs with modern conservation
+**Postcolonial folklore reading** _(Maximo Ramos, Modern Filipino folklore scholarship)_
 
----
+Modern scholars including Maximo Ramos read the kapre as a colonial-era racial pejorative (Spanish cafre, from Arabic kāfir) projected onto indigenous Aeta / Agta and other Negrito peoples and refracted into a forest-giant figure.
 
-## API Reference
+### Skeptical
 
-Machine-readable data is available in [`api.json`](api.json).
+**Cultural-folkloric figure** _(Mainstream Philippine folklore studies)_
 
-### Data Access
+The kapre is a fully recognized folkloric figure, not a cryptid; modern scholarship treats it as cultural, religious, and postcolonial subject matter.
 
-```javascript
-// Using WyrdnessAPI
-const wyrd = new WyrdnessAPI();
-const kapre = await wyrd.getPhenomenon('kapre');
-```
 
-### Direct Access
+## Indigenous Perspectives
 
-```
-Raw JSON: https://raw.githubusercontent.com/wyrdness/kapre/main/api.json
-```
+> ⚠️ **The etymology of 'kapre' (Spanish cafre, Arabic kāfir, 'infidel') reflects colonial Spanish racial categorization of Aeta / Agta and other Negrito Filipinos and of Africans; modern usage as a folkloric monster name is not racially loaded in everyday Filipino speech but should be discussed with awareness of its origin.**
 
----
+**Cultures**: Tagalog, Bikolano, Visayan, Cebuano
 
-## Sources & References
+The kapre figure operates as a guardian of trees and as a vehicle for environmental respect, often invoked alongside the polite formula 'tabi-tabi po' ('please make way') when passing forested or overgrown ground.
 
-See [SOURCES.md](SOURCES.md) for complete bibliography.
+_Guidelines: Cite Filipino folklorists (especially Maximo Ramos) directly; distinguish folkloric kapre from real Aeta / Agta peoples; observe local protocols ('tabi-tabi po') when documenting tree-spirit traditions in the field._
 
-### Primary Sources
+## Popular Culture
 
-- Ramos, M.D. (1971). *Creatures of Philippine Lower Mythology*. University of the Philippines Press.
-- Eugenio, D.L. (2007). *Philippine Folk Literature: An Anthology*. University of the Philippines Press.
-- Demetrio, F.R., et al. (1991). *The Soul Book: Introduction to Philippine Pagan Religion*. GCF Books.
+**Literature**: Maximo Ramos — Creatures of Philippine Lower Mythology (1971); Maximo Ramos — The Aswang Complex in Philippine Folklore (1971); Budjette Tan & Kajo Baldisimo — Trese (komiks, 2005–present); Severino Reyes (Lola Basyang) — Mga Kuwento ni Lola Basyang
+
+**Film / TV**: Trese — Netflix animated series (2021–); Shake, Rattle & Roll horror anthology — kapre segments; Spirit of the Glass and other Filipino horror films featuring kapre
+
+**Other**: Halloween and town-fiesta costume tradition in the Philippines; Tourism around 'old kapre balete trees' in several Philippine provinces
 
 ---
+## Research
 
+### Researchers
+
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Maximo D. Ramos | University of the Philippines (folklore) | Foundational mid-20th-century scholar of Philippine lower mythology, including Creatures of Philippine Lower Mythology (1971) | 1950s–1980s |
+| F. Landa Jocano | University of the Philippines (anthropology) | Anthropological study of Philippine folk religion and folk Catholicism | 1960s–2010s |
+| Herminia Meñez | Folklore studies (US / Philippines) | Author of 'Explorations in Philippine Folklore' (1996), with discussion of kapre and engkanto figures | 1980s–present |
+
+### Organizations
+
+- [Philippine Folklore Society (Maximo Ramos legacy)](https://www.aklatan.com.ph) — Documentation and dissemination of Philippine folkloric tradition
+
+Active research in Philippine folklore studies, postcolonial cultural studies, and Filipino popular-culture studies; significant attention to engkanto traditions in the context of environmental and Indigenous-rights discourses.
+
+---
+## Sources
+
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
+
+
+## How to Report a Sighting
+
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
+
+---
 ## License
 
-- **Content**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Data**: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-<div align="center">
-
-*Part of the [Wyrdness](https://github.com/wyrdness) Paranormal Archive*
-
-[Suggest Correction](../../issues/new?template=correction.yml) • [Full API](api.json)
-
-</div>
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._
